@@ -17,7 +17,7 @@
 
 ## 내려받기
 
-현재는 **알파 시험판**으로, 버그가 있을 수 있습니다. 설치 파일과 설치 방법은 [릴리스](https://github.com/Haapy-2/Jieum-app/releases)에서 확인할 수 있습니다.
+현재는 **베타 시험판**으로, 버그가 있을 수 있습니다. 설치 파일과 설치 방법은 [릴리스](https://github.com/Haapy-2/Jieum-app/releases)에서 확인할 수 있습니다.
 
 ## 문의
 
